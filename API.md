@@ -18,7 +18,7 @@ DT_Storage::get_file_url( string $key = '' )
 
 - __key__: For the given storage object key, a corresponding http url is created; with a 24 hours access window; otherwise, an empty string is returned.
 
-## Fetch storage object file thumbnail url
+## Fetch storage object image thumbnail url
 
 ```php
 DT_Storage::get_thumbnail_url( string $key = '' )
