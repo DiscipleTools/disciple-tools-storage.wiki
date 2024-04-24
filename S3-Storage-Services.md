@@ -9,7 +9,8 @@ Amazon S3 is more complicated to setup and create the correct permissions. We re
 4. Create an application key to access the bucket
    1. Go to Account > Application keys
    2. Click Add a New Application Key
-   3. Create the key ![image](https://github.com/DiscipleTools/disciple-tools-storage/assets/24901539/6c0cc48a-ec87-4a0b-a710-187ce96fce17)
+   3. Create the key
+![image](https://github.com/DiscipleTools/disciple-tools-storage/assets/24901539/6c0cc48a-ec87-4a0b-a710-187ce96fce17)
    4. Copy the keyID and the ApplicationKey to Use in D.T
 
  
