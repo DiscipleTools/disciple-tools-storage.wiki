@@ -14,4 +14,7 @@ Amazon S3 is more complicated to setup and create the correct permissions. We re
    4. Copy the keyID and the ApplicationKey to Use in D.T
 
  
+Ensure sufficient CORS permissions have been applied to target Backblaze bucket, as shown below:
+
+![5](https://github.com/DiscipleTools/disciple-tools-storage/raw/master/documentation/readme/imgs/5.png)
 
